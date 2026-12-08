@@ -1,0 +1,6 @@
+{
+  "name": "JobPilot – AI Job Application Assistant",
+  "description": "Track job applications and generate resume-grounded cover letters and interview questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
